@@ -17,26 +17,6 @@ On partage notre démarche, pas juste le flag : l'idée c'est de comprendre et d
 
 ---
 
-## ✍️ Format d'un writeup
-
-On garde le format simple de la team :
-
-```
-# [Nom du CTF] — [Nom du chall] · [Catégorie]
-
-**Le but :** ce qu'il fallait faire
-
-**La faille / l'astuce :** le déclic qui débloque
-
-**Les étapes :** comment on y est arrivé (commandes, payloads)
-
-**Le flag :** (optionnel)
-```
-
-Pas de pavé inutile : clair, direct, reproductible. Si quelqu'un lit ton writeup, il doit pouvoir refaire le challenge.
-
----
-
 ## 📁 Arborescence
 
 Un dossier par CTF, et dedans un sous-dossier par challenge (le writeup + ses pièces jointes ensemble) :
